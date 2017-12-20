@@ -14,18 +14,23 @@ This page will try to document and explain how **MoonShell** commands work.
 * Type `help` or `about` to examine available commands
 * Type `exit` or `quit` to quit **MoonShell**
 
+### SSH-related:
+
+* Type `ssh connect` to configure your connection
+* Type `ssh <username>@<host>` also works (for example: ssh someone@site.com)
+
 ### Options-related:
 
 * Type `options` to customize **MoonShell**
 * Type `themes` to show available themes
-* Type `theme` + theme name to apply it (for example `theme ocean`)
+* Type `theme <theme-name>` to apply it (for example: `theme ocean`)
 
 ### Places-related:
 
-* Type `addplace` adds current directory in Places
-* Type `removeplace` + ID removes the specific place (for example `removeplace 3`)
+* Type `addplace` to add current directory in Places
+* Type `removeplace <ID>` to remove the specific place (for example: `removeplace 3`)
 * Type `verifyplaces` to remove no longer valid directories from Places
-* Type `clearplaces` removes all directories from Places
+* Type `clearplaces` to remove all directories from Places
 
 ### Shortcuts:
 
